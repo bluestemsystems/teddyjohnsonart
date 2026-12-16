@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Teddy Johnson | Paintings: Landscapes, Skies, and Open Country</title>
-<meta name="description" content="Original landscape paintings by Teddy Johnson. Big skies, open fields, lone trees and country scenes. Originals available and commissions welcome.">
+<meta name="description" content="Original landscape paintings by Teddy Johnson. Big skies, open fields, lone trees and country scenes. Prints, originals and commissions.">
 <meta property="og:title" content="Teddy Johnson | Paintings">
 <meta property="og:description" content="Landscapes. Skies. Open country.">
 <meta property="og:image" content="https://www.teddyjohnsonart.com/images/hero.jpg">
@@ -12,157 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<style>
-/* ===== Palette ===== */
-:root{
-  --cream:#F2EDE2;
-  --slate:#354F67;
-  --forest:#46583C;
-  --sky:#819DA9;
-  --earth:#795B42;
-  --charcoal:#292C29;
-  --rule:rgba(41,44,41,.18);
-  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
-  --sans:'Lato','Helvetica Neue',Arial,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--charcoal);background:var(--cream);-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
-.eyebrow{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--earth)}
-h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,4vw,50px);line-height:1.1;letter-spacing:.02em;margin:10px 0 22px}
-.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--cream);padding:8px 14px;z-index:100}
-
-/* ===== Nav ===== */
-.site-nav{position:absolute;top:0;left:0;right:0;z-index:20;transition:background .3s ease,box-shadow .3s ease}
-.site-nav.solid{position:fixed;background:rgba(242,237,226,.96);box-shadow:0 1px 0 var(--rule)}
-.site-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
-.wordmark{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--cream);text-shadow:0 1px 8px rgba(0,0,0,.35)}
-.nav-links{display:flex;gap:40px;list-style:none}
-.nav-links a{font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:var(--cream);text-shadow:0 1px 8px rgba(0,0,0,.35);padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s}
-.nav-links a:hover,.nav-links a:focus-visible{border-color:currentColor}
-.site-nav.solid .wordmark,.site-nav.solid .nav-links a{color:var(--charcoal);text-shadow:none}
-.menu-toggle{display:none;background:none;border:1px solid currentColor;color:var(--cream);font:700 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:9px 14px;cursor:pointer}
-.site-nav.solid .menu-toggle{color:var(--charcoal)}
-
-/* ===== Hero ===== */
-.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-start;overflow:hidden;background:var(--slate)}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
-.hero::after{content:"";position:absolute;inset:0;background:
-  linear-gradient(90deg,rgba(20,28,36,.34) 0%,rgba(20,28,36,0) 60%),
-  linear-gradient(180deg,rgba(20,28,36,.38) 0%,rgba(20,28,36,0) 26%,rgba(20,28,36,0) 70%,rgba(20,28,36,.28) 100%)}
-.hero .wrap{position:relative;z-index:2;width:100%;display:flex;justify-content:flex-start}
-.hero-text{text-align:left;color:var(--cream);text-shadow:0 2px 18px rgba(10,16,22,.5);padding:clamp(130px,19vh,190px) 0 80px}
-.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6vw,86px);line-height:1;letter-spacing:.08em;white-space:nowrap}
-.hero .sub{font-family:var(--serif);font-weight:600;font-size:clamp(18px,2.2vw,26px);letter-spacing:.6em;margin:18px 0 0}
-.hero .line{width:84px;height:1px;background:var(--cream);margin:22px 0;opacity:.85}
-.hero .tag{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(19px,2vw,25px);letter-spacing:.02em}
-
-/* ===== Gallery ===== */
-.gallery{padding:90px 0 70px}
-.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:44px;flex-wrap:wrap}
-.gallery-head p{max-width:30em;color:#4c4f4b}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 36px}
-.art{display:block;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;width:100%}
-.art .frame{overflow:hidden;background:#e4ddcf;box-shadow:0 1px 2px rgba(41,44,41,.18)}
-.art img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease,filter .3s ease}
-.art:hover img,.art:focus-visible img{transform:scale(1.03)}
-.art:focus-visible{outline:2px solid var(--slate);outline-offset:6px}
-.art.more{display:none}
-.grid.expanded .art.more{display:block;animation:fade .5s ease both}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.more-wrap{text-align:center;margin-top:54px}
-.btn{display:inline-block;font:700 13px var(--sans);letter-spacing:.3em;text-transform:uppercase;text-decoration:none;color:var(--charcoal);background:transparent;border:1px solid var(--charcoal);padding:17px 38px;cursor:pointer;transition:background .2s,color .2s}
-.btn:hover,.btn:focus-visible{background:var(--charcoal);color:var(--cream)}
-
-/* ===== Band ===== */
-.band{position:relative;padding:58px 0;text-align:center;color:var(--cream);background:var(--charcoal) url('images/band.jpg') center/cover no-repeat}
-.band::before{content:"";position:absolute;inset:0;background:rgba(32,40,46,.62)}
-.band .inner{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px}
-.band .star{display:flex;align-items:center;gap:20px;width:min(480px,80%)}
-.band .star::before,.band .star::after{content:"";flex:1;height:1px;background:rgba(242,237,226,.7)}
-.band .star svg{width:22px;height:22px;fill:var(--cream)}
-.band p{font-family:var(--serif);font-weight:600;font-size:clamp(17px,2vw,22px);letter-spacing:.34em;text-transform:uppercase}
-
-/* ===== About ===== */
-.about{padding:110px 0}
-.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.about-img img{width:100%;box-shadow:0 1px 2px rgba(41,44,41,.18)}
-.about-text p{margin-bottom:18px;font-size:18px}
-.placeholder{color:var(--earth);font-style:italic}
-.signature{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--slate);margin-top:8px}
-
-/* ===== Contact ===== */
-.contact{background:var(--slate);color:var(--cream);padding:110px 0}
-.contact .eyebrow{color:#c9d6dc}
-.contact-head{text-align:center;max-width:640px;margin:0 auto 60px}
-.contact-head p{color:rgba(242,237,226,.82);font-size:18px}
-.reasons{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(242,237,226,.25);border-bottom:1px solid rgba(242,237,226,.25)}
-.reasons div{padding:38px 32px;text-align:center}
-.reasons div+div{border-left:1px solid rgba(242,237,226,.25)}
-.reasons h3{font-family:var(--serif);font-weight:600;font-size:26px;margin-bottom:8px}
-.reasons p{color:rgba(242,237,226,.78);font-size:16px}
-.contact-details{text-align:center;margin-top:56px}
-.contact-details a.email{font-family:var(--serif);font-size:clamp(24px,3vw,34px);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(242,237,226,.5);padding-bottom:4px;word-break:break-word}
-.contact-details a.email:hover{border-color:var(--cream)}
-.contact-details .small{margin-top:20px;font-size:15px;color:rgba(242,237,226,.75);letter-spacing:.04em}
-.contact .btn{color:var(--cream);border-color:var(--cream);margin-top:30px}
-.contact .btn:hover{background:var(--cream);color:var(--slate)}
-
-/* ===== Footer ===== */
-footer{background:var(--charcoal);color:rgba(242,237,226,.7);padding:42px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer .wordmark{font-size:20px;color:var(--cream);text-shadow:none}
-footer nav a{text-decoration:none;margin-left:26px;letter-spacing:.2em;text-transform:uppercase;font-size:12px}
-footer nav a:hover{color:var(--cream)}
-
-/* ===== Lightbox ===== */
-.lightbox{position:fixed;inset:0;z-index:60;background:rgba(24,26,24,.96);display:none;align-items:center;justify-content:center;flex-direction:column;padding:60px 70px 40px}
-.lightbox.open{display:flex}
-.lightbox img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain}
-.lightbox .cap{color:rgba(242,237,226,.8);margin-top:18px;font-size:13px;letter-spacing:.24em;text-transform:uppercase}
-.lb-btn{position:absolute;background:none;border:0;color:var(--cream);cursor:pointer;font:400 44px/1 var(--serif);padding:10px 16px;opacity:.8}
-.lb-btn:hover,.lb-btn:focus-visible{opacity:1}
-.lb-close{top:14px;right:18px;font-size:40px}
-.lb-prev{left:10px;top:50%;transform:translateY(-50%)}
-.lb-next{right:10px;top:50%;transform:translateY(-50%)}
-
-/* ===== Responsive ===== */
-@media (max-width:1024px){
-  .grid{grid-template-columns:repeat(2,1fr);gap:32px}
-  .about .wrap{gap:50px}
-}
-@media (max-width:760px){
-  body{font-size:16px}
-  .wrap{padding:0 22px}
-  .site-nav .wrap{height:70px}
-  .wordmark{font-size:20px}
-  .menu-toggle{display:block}
-  .nav-links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);box-shadow:0 1px 0 var(--rule);padding:8px 22px 18px}
-  .nav-links.open{display:flex}
-  .nav-links a{display:block;color:var(--charcoal);text-shadow:none;padding:14px 0}
-  .hero{min-height:78vh}
-  .hero-img{object-position:78% 70%}
-  .hero::after{background:linear-gradient(180deg,rgba(20,28,36,.45) 0%,rgba(20,28,36,.15) 45%,rgba(20,28,36,.35) 100%)}
-  .hero .sub{letter-spacing:.42em}
-  .hero h1{white-space:normal}
-  .hero-text{padding:150px 0 60px}
-  .band p{letter-spacing:.18em;font-size:16px}
-  .gallery,.about,.contact{padding:72px 0}
-  .grid{gap:22px}
-  .about .wrap{grid-template-columns:1fr;gap:40px}
-  .reasons{grid-template-columns:1fr}
-  .reasons div+div{border-left:0;border-top:1px solid rgba(242,237,226,.25)}
-  .lightbox{padding:60px 12px 30px}
-  .lb-prev,.lb-next{top:auto;bottom:14px;transform:none}
-  footer .wrap{flex-direction:column;text-align:center}
-  footer nav a{margin:0 12px}
-}
-@media (max-width:440px){.grid{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#paintings">Skip to paintings</a>
@@ -174,6 +24,7 @@ footer nav a:hover{color:var(--cream)}
     <button class="menu-toggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#paintings">Paintings</a></li>
+      <li><a href="shop.html">Prints</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -203,7 +54,7 @@ footer nav a:hover{color:var(--cream)}
         <p class="eyebrow">The Work</p>
         <h2>Paintings</h2>
       </div>
-      <p>Original paintings on canvas. Select any piece to see it larger.</p>
+      <p>Original paintings on canvas. Select any piece to see it larger, or <a href="shop.html">see the prints</a>.</p>
     </div>
     <div class="grid" id="grid"></div>
     <div class="more-wrap"><button class="btn" id="moreBtn" aria-expanded="false">View More Work</button></div>
@@ -218,11 +69,30 @@ footer nav a:hover{color:var(--cream)}
   </div>
 </div>
 
+<!-- ===== PRINTS ===== -->
+<section class="prints-teaser" id="prints">
+  <div class="wrap">
+    <div class="prints-teaser-text">
+      <p class="eyebrow">Prints</p>
+      <h2>Take One Home</h2>
+      <p>Prints of Teddy&#39;s paintings are on the way: fine art paper, gallery canvas, framed and metal, each made to order. Online ordering opens soon. Until then, ask about any painting and Teddy will help you get a print.</p>
+      <a class="btn" href="shop.html">See the Prints</a>
+    </div>
+    <ul class="prints-teaser-formats">
+      <li><span>Fine Art Poster</span><b>Coming soon</b></li>
+      <li><span>Framed Poster</span><b>Coming soon</b></li>
+      <li><span>Gallery Canvas</span><b>Coming soon</b></li>
+      <li><span>Framed Canvas</span><b>Coming soon</b></li>
+      <li><span>Metal Print</span><b>Coming soon</b></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ===== ABOUT ===== -->
 <section class="about" id="about">
   <div class="wrap">
     <div class="about-img">
-      <img src="images/painting-0495-sm.jpg" alt="Painting by Teddy Johnson of an elephant beside a tall tree and a small pagoda under a blue and pink sky" loading="lazy" width="900" height="713">
+      <img src="images/painting-0495-sm.jpg" alt="Painting by Teddy Johnson of an elephant beside a tall tree and a small pagoda under a blue and pink sky" loading="lazy" width="900" height="707">
     </div>
     <div class="about-text">
       <p class="eyebrow">About</p>
@@ -263,7 +133,7 @@ footer nav a:hover{color:var(--cream)}
   <div class="wrap">
     <a class="wordmark" href="#top">Teddy Johnson</a>
     <span>© <span id="yr">2026</span> Teddy Johnson. All artwork © the artist.</span>
-    <nav aria-label="Footer"><a href="#paintings">Paintings</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#paintings">Paintings</a><a href="shop.html">Prints</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   </div>
 </footer>
 
