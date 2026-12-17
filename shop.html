@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Prints | Teddy Johnson</title>
-<meta name="description" content="Fine art paper, canvas, framed and metal prints of Teddy Johnson's landscape paintings. Made to order, US shipping included.">
+<meta name="description" content="Fine art paper, canvas, framed, colored frame and metal prints of Teddy Johnson's landscape paintings. Made to order, US shipping included.">
 <meta property="og:title" content="Prints | Teddy Johnson">
 <meta property="og:description" content="Paper, canvas, framed and metal prints. Made to order.">
 <meta property="og:image" content="https://www.teddyjohnsonart.com/images/hero.jpg">
@@ -157,7 +157,7 @@
   <div class="wrap">
     <div class="formats-head">
       <p class="eyebrow">Formats</p>
-      <h2>Five Ways to Hang It</h2>
+      <h2>Six Ways to Hang It</h2>
     </div>
     <div class="formats-grid" id="formatsGrid"></div>
     <p class="shop-note">Prints are made to order and shipped straight from the print studio, so please allow a little extra time. Looking for the original painting instead? <a href="mailto:teddyjohnsonart@gmail.com?subject=Original%20painting%20inquiry">Ask Teddy</a> whether it is still available.</p>
@@ -267,7 +267,7 @@
     elCap.textContent=mock?'':'Print preview photo coming soon';
     if(url){
       elGo.href=url; elGo.textContent='Buy this print →';
-      elNote.textContent='Choose your size at checkout, on Teddy’s secure Square store.';
+      elNote.textContent='Choose your '+(f.choose||'size')+' at checkout, on Teddy’s secure Square store.';
     }else{
       /* No priced Square listing yet: send an email instead of a dead button. */
       elGo.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Print inquiry: '+art.title+' ('+f.label+')');

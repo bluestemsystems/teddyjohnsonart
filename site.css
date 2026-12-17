@@ -179,7 +179,7 @@ footer nav a:hover{color:var(--cream)}
 .print-buy:hover,.print-buy:focus-visible{background:var(--charcoal);color:var(--cream)}
 .formats{background:#e9e2d4;padding:100px 0}
 .formats-head{text-align:center;max-width:640px;margin:0 auto 50px}
-.formats-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.formats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
 .format-card{background:var(--cream);padding:30px 24px}
 .format-card h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.2;margin-bottom:10px}
 .format-card p{font-size:15px;color:#4c4f4b;margin-bottom:14px}

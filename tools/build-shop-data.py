@@ -50,6 +50,12 @@ FORMATS = [
      "blurb": "The same matte print in a 0.75″ ayous wood frame behind an "
               "acrylite front protector. Hanging hardware included.",
      "sizes": [{"size": "8x10", "price": 55}, {"size": "11x14", "price": 75}]},
+    {"key": "colored-frame-poster", "label": "Colored Frame Poster",
+     "blurb": "The matte print in a solid pinewood frame with a matte finish, in "
+              "8 colors: ocean blue, red, forest green, lilac, orange, mint "
+              "green, pink or yellow. Ready to hang.",
+     "choose": "frame color and size",
+     "sizes": [{"size": "8x10", "price": 75}, {"size": "11x14", "price": 85}]},
     {"key": "canvas", "label": "Gallery Canvas",
      "blurb": "1.25″ thick poly-cotton canvas, hand-stretched over solid wood "
               "bars with mounting brackets fitted. Arrives ready to hang.",
@@ -164,10 +170,11 @@ def main():
         missing = [f["key"] for f in FORMATS if f["key"] not in art["products"]]
         nomock = [f["key"] for f in FORMATS if f["key"] not in art["mockups"]]
         gaps += len(missing)
-        status = "all 5" if not missing else f"MISSING {', '.join(missing)}"
+        status = (f"all {len(FORMATS)}" if not missing
+                  else f"MISSING {', '.join(missing)}")
         if nomock:
             status += f"  [no mockup: {len(nomock)}]"
-        print(f"  {art['title']:<26} {len(art['products'])}/5  {status}")
+        print(f"  {art['title']:<26} {len(art['products'])}/{len(FORMATS)}  {status}")
     print(f"\n{gaps} missing listing(s). Each one shows 'Ask about this print' "
           "instead of a buy link.")
 
