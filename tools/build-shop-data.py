@@ -42,41 +42,41 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 # Check each against Printful's base cost before launch. Shipping is baked into
 # the price, so Square's own shipping must stay at $0 or buyers pay it twice.
 
-# One example photo per format: Printful's mockups of Teddy's own paintings,
-# as Printful pushed them to his Square Online store (Square's image CDN).
-EX = "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/"
 FORMATS = [
     {"key": "poster", "label": "Fine Art Poster",
      "blurb": "Museum-quality matte paper, 189 g/m² and 10.3 mil thick. No glare, "
               "rich color, ready to frame however you like.",
-     "example": {"src": EX + "AB7DJ6SGYRUCTPAZSU4RWCLU.jpeg?width=640", "alt": "Watching the Fence Line as an unframed fine art poster"},
      "sizes": [{"size": "8x10", "price": 30}, {"size": "11x14", "price": 35}]},
     {"key": "framed-poster", "label": "Framed Poster",
      "blurb": "The same matte print in a 0.75″ ayous wood frame behind an "
               "acrylite front protector. Hanging hardware included.",
-     "example": {"src": EX + "WKYIJ36V6GJCMEDVZWWHKZC5.jpeg?width=640", "alt": "Blue Tree, Lavender Sky as a black framed poster"},
      "sizes": [{"size": "8x10", "price": 55}, {"size": "11x14", "price": 75}]},
     {"key": "colored-frame-poster", "label": "Colored Frame Poster",
      "blurb": "The matte print in a solid pinewood frame with a matte finish, in "
               "8 colors: ocean blue, red, forest green, lilac, orange, mint "
               "green, pink or yellow. Ready to hang.",
      "choose": "frame color and size",
-     "example": {"src": EX + "ZLNJGEYGRQSO4GIIC3MQ7YGC.jpeg?width=640", "alt": "Barn on the Hill as a colored frame poster"},
+     # Keep keys in step with FRAME_COLORS in make-mockups.py.
+     "colors": [{"key": "ocean-blue", "label": "Ocean blue", "hex": "#2e6096"},
+                {"key": "red", "label": "Red", "hex": "#b02a28"},
+                {"key": "forest-green", "label": "Forest green", "hex": "#2c5238"},
+                {"key": "lilac", "label": "Lilac", "hex": "#b6a4ce"},
+                {"key": "orange", "label": "Orange", "hex": "#e27a34"},
+                {"key": "mint-green", "label": "Mint green", "hex": "#a4d6be"},
+                {"key": "pink", "label": "Pink", "hex": "#eca6ba"},
+                {"key": "yellow", "label": "Yellow", "hex": "#eec846"}],
      "sizes": [{"size": "8x10", "price": 75}, {"size": "11x14", "price": 85}]},
     {"key": "canvas", "label": "Gallery Canvas",
      "blurb": "1.25″ thick poly-cotton canvas, hand-stretched over solid wood "
               "bars with mounting brackets fitted. Arrives ready to hang.",
-     "example": {"src": EX + "WXXDFSA5SZEPGUKG6CQVFNLZ.jpeg?width=640", "alt": "Pink Sky Reverie as a gallery canvas hanging on a wood wall"},
      "sizes": [{"size": "8x10", "price": 45}, {"size": "11x14", "price": 55}]},
     {"key": "framed-canvas", "label": "Framed Canvas",
      "blurb": "Canvas set in a 1.25″ pine frame with an open back, so the "
               "painting seems to float. Wall mount fitted.",
-     "example": {"src": EX + "2YUSDATYRFQNOCZPL4P76A7Q.jpeg?width=640", "alt": "The Wanderer as a framed canvas"},
      "sizes": [{"size": "8x10", "price": 75}, {"size": "11x14", "price": 105}]},
     {"key": "metal", "label": "Metal Print",
      "blurb": "Aluminium on an MDF frame that hangs half an inch off the wall. "
               "Scratch and fade resistant, with colors that glow.",
-     "example": {"src": EX + "CXXC5D2GYWGGRNDFS5FTDWNR.jpeg?width=640", "alt": "Cabin in Bloom as a metal print"},
      "sizes": [{"size": "8x10", "price": 90}, {"size": "11x14", "price": 120}]},
 ]
 
@@ -165,14 +165,18 @@ def main():
             for s in sorted(unmatched):
                 print(f"    {s}", file=sys.stderr)
 
-    # Per-format mockups from Printful (tools/fetch-mockups.py), one per
-    # painting+format, reused across that format's sizes.
+    # Per-format mockups from tools/make-mockups.py, one per painting+format
+    # (and per frame color), reused across that format's sizes.
     for slug, art in cards.items():
         art["mockups"] = {}
         for f in FORMATS:
             rel = f"images/mockups/{slug}-{f['key']}.webp"
             if (REPO / rel).exists():
                 art["mockups"][f["key"]] = rel
+            for c in f.get("colors", []):
+                rel = f"images/mockups/{slug}-{f['key']}-{c['key']}.webp"
+                if (REPO / rel).exists():
+                    art["mockups"][f"{f['key']}:{c['key']}"] = rel
 
     print("\ncoverage:")
     gaps = 0

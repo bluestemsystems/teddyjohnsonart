@@ -6,10 +6,6 @@ window.PRINT_SHOP = {
    "key": "poster",
    "label": "Fine Art Poster",
    "blurb": "Museum-quality matte paper, 189 g/m² and 10.3 mil thick. No glare, rich color, ready to frame however you like.",
-   "example": {
-    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/AB7DJ6SGYRUCTPAZSU4RWCLU.jpeg?width=640",
-    "alt": "Watching the Fence Line as an unframed fine art poster"
-   },
    "sizes": [
     {
      "size": "8x10",
@@ -25,10 +21,6 @@ window.PRINT_SHOP = {
    "key": "framed-poster",
    "label": "Framed Poster",
    "blurb": "The same matte print in a 0.75″ ayous wood frame behind an acrylite front protector. Hanging hardware included.",
-   "example": {
-    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/WKYIJ36V6GJCMEDVZWWHKZC5.jpeg?width=640",
-    "alt": "Blue Tree, Lavender Sky as a black framed poster"
-   },
    "sizes": [
     {
      "size": "8x10",
@@ -45,10 +37,48 @@ window.PRINT_SHOP = {
    "label": "Colored Frame Poster",
    "blurb": "The matte print in a solid pinewood frame with a matte finish, in 8 colors: ocean blue, red, forest green, lilac, orange, mint green, pink or yellow. Ready to hang.",
    "choose": "frame color and size",
-   "example": {
-    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/ZLNJGEYGRQSO4GIIC3MQ7YGC.jpeg?width=640",
-    "alt": "Barn on the Hill as a colored frame poster"
-   },
+   "colors": [
+    {
+     "key": "ocean-blue",
+     "label": "Ocean blue",
+     "hex": "#2e6096"
+    },
+    {
+     "key": "red",
+     "label": "Red",
+     "hex": "#b02a28"
+    },
+    {
+     "key": "forest-green",
+     "label": "Forest green",
+     "hex": "#2c5238"
+    },
+    {
+     "key": "lilac",
+     "label": "Lilac",
+     "hex": "#b6a4ce"
+    },
+    {
+     "key": "orange",
+     "label": "Orange",
+     "hex": "#e27a34"
+    },
+    {
+     "key": "mint-green",
+     "label": "Mint green",
+     "hex": "#a4d6be"
+    },
+    {
+     "key": "pink",
+     "label": "Pink",
+     "hex": "#eca6ba"
+    },
+    {
+     "key": "yellow",
+     "label": "Yellow",
+     "hex": "#eec846"
+    }
+   ],
    "sizes": [
     {
      "size": "8x10",
@@ -64,10 +94,6 @@ window.PRINT_SHOP = {
    "key": "canvas",
    "label": "Gallery Canvas",
    "blurb": "1.25″ thick poly-cotton canvas, hand-stretched over solid wood bars with mounting brackets fitted. Arrives ready to hang.",
-   "example": {
-    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/WXXDFSA5SZEPGUKG6CQVFNLZ.jpeg?width=640",
-    "alt": "Pink Sky Reverie as a gallery canvas hanging on a wood wall"
-   },
    "sizes": [
     {
      "size": "8x10",
@@ -83,10 +109,6 @@ window.PRINT_SHOP = {
    "key": "framed-canvas",
    "label": "Framed Canvas",
    "blurb": "Canvas set in a 1.25″ pine frame with an open back, so the painting seems to float. Wall mount fitted.",
-   "example": {
-    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/2YUSDATYRFQNOCZPL4P76A7Q.jpeg?width=640",
-    "alt": "The Wanderer as a framed canvas"
-   },
    "sizes": [
     {
      "size": "8x10",
@@ -102,10 +124,6 @@ window.PRINT_SHOP = {
    "key": "metal",
    "label": "Metal Print",
    "blurb": "Aluminium on an MDF frame that hangs half an inch off the wall. Scratch and fade resistant, with colors that glow.",
-   "example": {
-    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/CXXC5D2GYWGGRNDFS5FTDWNR.jpeg?width=640",
-    "alt": "Cabin in Bloom as a metal print"
-   },
    "sizes": [
     {
      "size": "8x10",
@@ -131,7 +149,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-poster/EQY24MC5N6Y7WMWJ2D2AD5M4",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-colored-frame-poster/MASGPF3CQOLGLLLRXVNKRGES"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/pink-sky-reverie-poster.webp",
+    "framed-poster": "images/mockups/pink-sky-reverie-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/pink-sky-reverie-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/pink-sky-reverie-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/pink-sky-reverie-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/pink-sky-reverie-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/pink-sky-reverie-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/pink-sky-reverie-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/pink-sky-reverie-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/pink-sky-reverie-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/pink-sky-reverie-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/pink-sky-reverie-canvas.webp",
+    "framed-canvas": "images/mockups/pink-sky-reverie-framed-canvas.webp",
+    "metal": "images/mockups/pink-sky-reverie-metal.webp"
+   }
   },
   "watching-the-fence-line": {
    "title": "Watching the Fence Line",
@@ -145,7 +178,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-poster/ZWBA7ZMCE73DXD4X6R5VZE3H",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-colored-frame-poster/ITAV2U2SJPXYWVM6SMSI6BIW"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/watching-the-fence-line-poster.webp",
+    "framed-poster": "images/mockups/watching-the-fence-line-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/watching-the-fence-line-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/watching-the-fence-line-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/watching-the-fence-line-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/watching-the-fence-line-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/watching-the-fence-line-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/watching-the-fence-line-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/watching-the-fence-line-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/watching-the-fence-line-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/watching-the-fence-line-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/watching-the-fence-line-canvas.webp",
+    "framed-canvas": "images/mockups/watching-the-fence-line-framed-canvas.webp",
+    "metal": "images/mockups/watching-the-fence-line-metal.webp"
+   }
   },
   "the-wanderer": {
    "title": "The Wanderer",
@@ -159,7 +207,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/the-wanderer-poster/4VSAYC7XTYS6NKBHLUZITGOY",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/the-wanderer-colored-frame-poster/JYAJCQJPZDAHZZXN3KPEGUVU"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/the-wanderer-poster.webp",
+    "framed-poster": "images/mockups/the-wanderer-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/the-wanderer-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/the-wanderer-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/the-wanderer-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/the-wanderer-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/the-wanderer-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/the-wanderer-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/the-wanderer-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/the-wanderer-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/the-wanderer-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/the-wanderer-canvas.webp",
+    "framed-canvas": "images/mockups/the-wanderer-framed-canvas.webp",
+    "metal": "images/mockups/the-wanderer-metal.webp"
+   }
   },
   "barn-on-the-hill": {
    "title": "Barn on the Hill",
@@ -173,7 +236,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-poster/IKH7K4L2KPGWPYAQTEZRJVDT",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-colored-frame-poster/URBSLLB32UXBVCROUVIVPUEI"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/barn-on-the-hill-poster.webp",
+    "framed-poster": "images/mockups/barn-on-the-hill-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/barn-on-the-hill-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/barn-on-the-hill-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/barn-on-the-hill-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/barn-on-the-hill-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/barn-on-the-hill-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/barn-on-the-hill-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/barn-on-the-hill-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/barn-on-the-hill-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/barn-on-the-hill-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/barn-on-the-hill-canvas.webp",
+    "framed-canvas": "images/mockups/barn-on-the-hill-framed-canvas.webp",
+    "metal": "images/mockups/barn-on-the-hill-metal.webp"
+   }
   },
   "wildflower-crossing": {
    "title": "Wildflower Crossing",
@@ -187,7 +265,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/wildflower-crossing-poster/INBS3TUWYKBSZGGWUS5KR7AF",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/wildflower-crossing-colored-frame-poster/44TEA7MIOF6BIPLVWOKFR23S"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/wildflower-crossing-poster.webp",
+    "framed-poster": "images/mockups/wildflower-crossing-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/wildflower-crossing-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/wildflower-crossing-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/wildflower-crossing-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/wildflower-crossing-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/wildflower-crossing-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/wildflower-crossing-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/wildflower-crossing-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/wildflower-crossing-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/wildflower-crossing-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/wildflower-crossing-canvas.webp",
+    "framed-canvas": "images/mockups/wildflower-crossing-framed-canvas.webp",
+    "metal": "images/mockups/wildflower-crossing-metal.webp"
+   }
   },
   "blue-tree-lavender-sky": {
    "title": "Blue Tree, Lavender Sky",
@@ -201,7 +294,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-poster/KMP5Y5LLN4GLM6DOAB3IVIWT",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-colored-frame-poster/UWKN3YLIMZGVKJ2G4V3LC3YU"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/blue-tree-lavender-sky-poster.webp",
+    "framed-poster": "images/mockups/blue-tree-lavender-sky-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/blue-tree-lavender-sky-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/blue-tree-lavender-sky-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/blue-tree-lavender-sky-canvas.webp",
+    "framed-canvas": "images/mockups/blue-tree-lavender-sky-framed-canvas.webp",
+    "metal": "images/mockups/blue-tree-lavender-sky-metal.webp"
+   }
   },
   "spring-by-the-creek": {
    "title": "Spring by the Creek",
@@ -215,7 +323,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-poster/2R2RWY43ICUPLNUUXLZ6KI2G",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-colored-frame-poster/5HXJRM6J5CFVXFPKXDUMS3K2"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/spring-by-the-creek-poster.webp",
+    "framed-poster": "images/mockups/spring-by-the-creek-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/spring-by-the-creek-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/spring-by-the-creek-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/spring-by-the-creek-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/spring-by-the-creek-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/spring-by-the-creek-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/spring-by-the-creek-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/spring-by-the-creek-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/spring-by-the-creek-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/spring-by-the-creek-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/spring-by-the-creek-canvas.webp",
+    "framed-canvas": "images/mockups/spring-by-the-creek-framed-canvas.webp",
+    "metal": "images/mockups/spring-by-the-creek-metal.webp"
+   }
   },
   "down-the-green-river": {
    "title": "Down the Green River",
@@ -229,7 +352,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/down-the-green-river-poster/WIP4GTF5B6O624SC5ZEN2XG4",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/down-the-green-river-colored-frame-poster/JKQ3WRWK33VVWBSR23QVCR3V"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/down-the-green-river-poster.webp",
+    "framed-poster": "images/mockups/down-the-green-river-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/down-the-green-river-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/down-the-green-river-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/down-the-green-river-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/down-the-green-river-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/down-the-green-river-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/down-the-green-river-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/down-the-green-river-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/down-the-green-river-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/down-the-green-river-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/down-the-green-river-canvas.webp",
+    "framed-canvas": "images/mockups/down-the-green-river-framed-canvas.webp",
+    "metal": "images/mockups/down-the-green-river-metal.webp"
+   }
   },
   "cabin-in-bloom": {
    "title": "Cabin in Bloom",
@@ -243,7 +381,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-poster/BIK2J4YPLGXH7WQD26ZDG6JE",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-colored-frame-poster/6EJI2VAUJPORC7RDOQ6O722C"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/cabin-in-bloom-poster.webp",
+    "framed-poster": "images/mockups/cabin-in-bloom-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/cabin-in-bloom-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/cabin-in-bloom-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/cabin-in-bloom-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/cabin-in-bloom-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/cabin-in-bloom-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/cabin-in-bloom-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/cabin-in-bloom-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/cabin-in-bloom-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/cabin-in-bloom-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/cabin-in-bloom-canvas.webp",
+    "framed-canvas": "images/mockups/cabin-in-bloom-framed-canvas.webp",
+    "metal": "images/mockups/cabin-in-bloom-metal.webp"
+   }
   },
   "last-light": {
    "title": "Last Light",
@@ -257,7 +410,22 @@ window.PRINT_SHOP = {
     "poster": "https://teddy-johnson-art.square.site/product/last-light-poster/WWMQAJOMGSXPJQ4LBW47RQRL",
     "colored-frame-poster": "https://teddy-johnson-art.square.site/product/last-light-colored-frame-poster/CVZQWOW23KBTAGWBXBTJX7TY"
    },
-   "mockups": {}
+   "mockups": {
+    "poster": "images/mockups/last-light-poster.webp",
+    "framed-poster": "images/mockups/last-light-framed-poster.webp",
+    "colored-frame-poster": "images/mockups/last-light-colored-frame-poster.webp",
+    "colored-frame-poster:ocean-blue": "images/mockups/last-light-colored-frame-poster-ocean-blue.webp",
+    "colored-frame-poster:red": "images/mockups/last-light-colored-frame-poster-red.webp",
+    "colored-frame-poster:forest-green": "images/mockups/last-light-colored-frame-poster-forest-green.webp",
+    "colored-frame-poster:lilac": "images/mockups/last-light-colored-frame-poster-lilac.webp",
+    "colored-frame-poster:orange": "images/mockups/last-light-colored-frame-poster-orange.webp",
+    "colored-frame-poster:mint-green": "images/mockups/last-light-colored-frame-poster-mint-green.webp",
+    "colored-frame-poster:pink": "images/mockups/last-light-colored-frame-poster-pink.webp",
+    "colored-frame-poster:yellow": "images/mockups/last-light-colored-frame-poster-yellow.webp",
+    "canvas": "images/mockups/last-light-canvas.webp",
+    "framed-canvas": "images/mockups/last-light-framed-canvas.webp",
+    "metal": "images/mockups/last-light-metal.webp"
+   }
   }
  }
 };
