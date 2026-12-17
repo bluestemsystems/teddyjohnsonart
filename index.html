@@ -7,12 +7,12 @@
 <meta name="description" content="Original landscape paintings by Teddy Johnson. Big skies, open fields, lone trees and country scenes. Prints, originals and commissions.">
 <meta property="og:title" content="Teddy Johnson | Paintings">
 <meta property="og:description" content="Landscapes. Skies. Open country.">
-<meta property="og:image" content="https://www.teddyjohnsonart.com/images/hero.jpg">
+<meta property="og:image" content="https://www.teddyjohnsonart.com/images/hero.jpg?v=wm1">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261217d">
+<link rel="stylesheet" href="site.css?v=20261217e">
 </head>
 <body>
 <a class="skip" href="#paintings">Skip to paintings</a>
@@ -35,7 +35,7 @@
 
 <!-- ===== HERO ===== -->
 <section class="hero" aria-label="Introduction">
-  <img class="hero-img" src="images/hero.jpg" alt="Painting by Teddy Johnson of a rolling green hill under a teal sky, with a red barn and a blooming tree in the corner" fetchpriority="high">
+  <img class="hero-img" src="images/hero.jpg?v=wm1" alt="Painting by Teddy Johnson of a rolling green hill under a teal sky, with a red barn and a blooming tree in the corner" fetchpriority="high">
   <div class="wrap">
     <div class="hero-text">
       <h1>TEDDY JOHNSON</h1>
@@ -93,7 +93,7 @@
 <section class="about" id="about">
   <div class="wrap">
     <div class="about-img">
-      <img src="images/painting-0495-sm.jpg" alt="Painting by Teddy Johnson of an elephant beside a tall tree and a small pagoda under a blue and pink sky" loading="lazy" width="900" height="707">
+      <img src="images/painting-0495-sm.jpg?v=wm1" alt="Painting by Teddy Johnson of an elephant beside a tall tree and a small pagoda under a blue and pink sky" loading="lazy" width="900" height="707">
     </div>
     <div class="about-text">
       <p class="eyebrow">About</p>
@@ -175,7 +175,7 @@ var PAINTINGS = [
     var b=document.createElement('button');
     b.className='art'+(p.featured?'':' more');
     b.setAttribute('aria-label','View larger: '+(p.title||p.alt));
-    b.innerHTML='<div class="frame"><img src="images/'+p.file+'-sm.jpg" alt="'+p.alt.replace(/"/g,'&quot;')+'" loading="lazy" width="900" height="675"></div>';
+    b.innerHTML='<div class="frame"><img src="images/'+p.file+'-sm.jpg?v=wm1" alt="'+p.alt.replace(/"/g,'&quot;')+'" loading="lazy" width="900" height="675"></div>';
     b.addEventListener('click',function(){open(i)});
     grid.appendChild(b);
   });
@@ -193,7 +193,7 @@ var PAINTINGS = [
   var lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),cap=lb.querySelector('.cap'),cur=0,last=null;
   function open(i){
     cur=(i+ordered.length)%ordered.length;var p=ordered[cur];
-    lbImg.src='images/'+p.file+'.jpg';lbImg.alt=p.alt;
+    lbImg.src='images/'+p.file+'.jpg?v=wm1';lbImg.alt=p.alt;
     cap.textContent=(p.title?p.title+'  ·  ':'')+(cur+1)+' / '+ordered.length;
     if(!lb.classList.contains('open')){last=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus();}
   }
