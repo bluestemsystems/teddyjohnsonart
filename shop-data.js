@@ -83,70 +83,130 @@ window.PRINT_SHOP = {
    "title": "Pink Sky Reverie",
    "thumb": "images/painting-0497-sm.jpg",
    "full": "images/painting-0497.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-canvas/YX5MBPSXNXMECGLYDNH5NOIY",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-framed-canvas/AB6PPIC6RRYMYLARM33PFUE7",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-framed-poster/XC2OQV6UVQUTMM7LAVGV7U5A",
+    "metal": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-metal/D2FLLOC4OIFATSNYD5J42GJT",
+    "poster": "https://teddy-johnson-art.square.site/product/pink-sky-reverie-poster/EQY24MC5N6Y7WMWJ2D2AD5M4"
+   },
    "mockups": {}
   },
   "watching-the-fence-line": {
    "title": "Watching the Fence Line",
    "thumb": "images/painting-0496-sm.jpg",
    "full": "images/painting-0496.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-canvas/YFPVY7OBYUE22OB5YSEYU73R",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-framed-canvas/TUJCS3P7QLZBWP45VDDLKWLN",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-framed-poster/HZUDQYNPVEZEBT73UEMBC3XD",
+    "metal": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-metal/CHHCMB44VDUKDWG3LB2GMCJG",
+    "poster": "https://teddy-johnson-art.square.site/product/watching-the-fence-line-poster/ZWBA7ZMCE73DXD4X6R5VZE3H"
+   },
    "mockups": {}
   },
   "the-wanderer": {
    "title": "The Wanderer",
    "thumb": "images/painting-0495-sm.jpg",
    "full": "images/painting-0495.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/the-wanderer-canvas/3WDO56243FW3E4PMLOJBXII6",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/the-wanderer-framed-canvas/YLXRCTFPBDSHFWQJCLIGCPX3",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/the-wanderer-framed-poster/6A7DUQJBLACND5MKYB43265O",
+    "metal": "https://teddy-johnson-art.square.site/product/the-wanderer-metal/5NUNYOKPNUOTQBYEGM6CJEX4",
+    "poster": "https://teddy-johnson-art.square.site/product/the-wanderer-poster/4VSAYC7XTYS6NKBHLUZITGOY"
+   },
    "mockups": {}
   },
   "barn-on-the-hill": {
    "title": "Barn on the Hill",
    "thumb": "images/painting-0493-sm.jpg",
    "full": "images/painting-0493.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-canvas/HAOLN45GHPF5AEJEYNWSUTGL",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-framed-canvas/MAGPA5HQRMZQ3KXCQ3LK4Q6K",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-framed-poster/SCC6INKD3XVQTLYBF3CNZCH5",
+    "metal": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-metal/3CLZQVH67CVAMKWACGTJ6ELP",
+    "poster": "https://teddy-johnson-art.square.site/product/barn-on-the-hill-poster/IKH7K4L2KPGWPYAQTEZRJVDT"
+   },
    "mockups": {}
   },
   "wildflower-crossing": {
    "title": "Wildflower Crossing",
    "thumb": "images/painting-0489-sm.jpg",
    "full": "images/painting-0489.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/wildflower-crossing-canvas/PNOV5UVIVTRGRMGJ4FG4H44W",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/wildflower-crossing-framed-canvas/N3S4E3JENBKJT62HDP7ZGGWS",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/wildflower-crossing-framed-poster/RUFS3FSUZDO3JPTQABTXIHTF",
+    "metal": "https://teddy-johnson-art.square.site/product/wildflower-crossing-metal/LWHLLMSL4X4PABAMFTX5W5HX",
+    "poster": "https://teddy-johnson-art.square.site/product/wildflower-crossing-poster/INBS3TUWYKBSZGGWUS5KR7AF"
+   },
    "mockups": {}
   },
   "blue-tree-lavender-sky": {
    "title": "Blue Tree, Lavender Sky",
    "thumb": "images/painting-0491-sm.jpg",
    "full": "images/painting-0491.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-canvas/2CMLECAWZW7TONI7KWPLPKZZ",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-framed-canvas/WBPBS4O7YA4RVF6KNELQEX2L",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-framed-poster/ZNTNUI42F2T2VNVJEZN3ENR4",
+    "metal": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-metal/Q4VB2EZN4JWZOOCVA54ABU3W",
+    "poster": "https://teddy-johnson-art.square.site/product/blue-tree-lavender-sky-poster/KMP5Y5LLN4GLM6DOAB3IVIWT"
+   },
    "mockups": {}
   },
   "spring-by-the-creek": {
    "title": "Spring by the Creek",
    "thumb": "images/painting-0490-sm.jpg",
    "full": "images/painting-0490.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-canvas/KZXGW4EKEVX5VXHC3ZHAC4FV",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-framed-canvas/HF4GT7DHQBLZLSUWFV5MMUVW",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-framed-poster/OFMLROIXJWSUPUWRUNUSNPG5",
+    "metal": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-metal/KXYWMRXYCSCPFDB3LGUMIY3P",
+    "poster": "https://teddy-johnson-art.square.site/product/spring-by-the-creek-poster/2R2RWY43ICUPLNUUXLZ6KI2G"
+   },
    "mockups": {}
   },
   "down-the-green-river": {
    "title": "Down the Green River",
    "thumb": "images/painting-0492-sm.jpg",
    "full": "images/painting-0492.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/down-the-green-river-canvas/ADQ7U5PUDCWPHPT6B2CDVRVG",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/down-the-green-river-framed-canvas/UTQVW4CLPWMWEKDHDGYKF67K",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/down-the-green-river-framed-poster/CFWZKYIZ2T7IRZWWMZAFRN75",
+    "metal": "https://teddy-johnson-art.square.site/product/down-the-green-river-metal/3HMY4JHYQEOEYX3PDEHLJDBL",
+    "poster": "https://teddy-johnson-art.square.site/product/down-the-green-river-poster/WIP4GTF5B6O624SC5ZEN2XG4"
+   },
    "mockups": {}
   },
   "cabin-in-bloom": {
    "title": "Cabin in Bloom",
    "thumb": "images/painting-0487-sm.jpg",
    "full": "images/painting-0487.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-canvas/R7ZIJR23SF6M3JUPBVL35ODF",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-framed-canvas/GLWR3V7K2T2B2NBZPYIMQEKU",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-framed-poster/CLUXSMX6GAGVJ2A7N6JKGQYZ",
+    "metal": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-metal/RJ344MISYOQOICL3YEANY36N",
+    "poster": "https://teddy-johnson-art.square.site/product/cabin-in-bloom-poster/BIK2J4YPLGXH7WQD26ZDG6JE"
+   },
    "mockups": {}
   },
   "last-light": {
    "title": "Last Light",
    "thumb": "images/painting-0494-sm.jpg",
    "full": "images/painting-0494.jpg",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/last-light-canvas/Y63V5MAAKAVXXEPDFYB3DYOO",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/last-light-framed-canvas/2HYA2N26FM3L5BEPBSL4OYB4",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/last-light-framed-poster/RAY7UL5RCIZRZRMKLEH3XZOA",
+    "metal": "https://teddy-johnson-art.square.site/product/last-light-metal/44W2VFHDD6THWVZRC5Y2O5DI",
+    "poster": "https://teddy-johnson-art.square.site/product/last-light-poster/WWMQAJOMGSXPJQ4LBW47RQRL"
+   },
    "mockups": {}
   }
  }

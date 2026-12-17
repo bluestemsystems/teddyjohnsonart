@@ -10,6 +10,7 @@ if an item is recreated, so this file is generated, never hand-written.
     python3 tools/build-shop-data.py             # fetch sitemap, write shop-data.js
     python3 tools/build-shop-data.py --check     # report only, write nothing
     python3 tools/build-shop-data.py --offline   # no Square yet: write with no links
+    python3 tools/build-shop-data.py --sitemap-file saved.xml  # use a saved copy
 
 Worth knowing before you edit:
 
@@ -30,7 +31,7 @@ import urllib.request
 
 # Set this to Teddy's Square Online address once the store exists,
 # e.g. "https://teddyjohnsonart.square.site/sitemap.xml".
-SITEMAP = "https://REPLACE-ME.square.site/sitemap.xml"
+SITEMAP = "https://teddy-johnson-art.square.site/sitemap.xml"
 REPO = pathlib.Path(__file__).resolve().parent.parent
 
 # Sizes: Teddy's canvases are 11x14 in shape, and the print photos are about
@@ -118,6 +119,8 @@ def parse_sitemap(xml):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="report only")
+    ap.add_argument("--sitemap-file",
+                    help="read a saved copy of the sitemap instead of fetching")
     ap.add_argument("--offline", action="store_true",
                     help="skip Square; write data with no product links")
     args = ap.parse_args()
@@ -129,7 +132,9 @@ def main():
         if "REPLACE-ME" in SITEMAP:
             sys.exit("Set SITEMAP at the top of this file to Teddy's Square "
                      "Online address first (or run with --offline).")
-        listings = parse_sitemap(fetch(SITEMAP))
+        xml = (pathlib.Path(args.sitemap_file).read_text() if args.sitemap_file
+               else fetch(SITEMAP))
+        listings = parse_sitemap(xml)
         print(f"sitemap:   {len(listings)} product listings")
         unmatched = set()
         for url, square_slug, fmt in listings:
