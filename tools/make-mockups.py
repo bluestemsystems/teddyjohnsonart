@@ -275,6 +275,8 @@ def metal(art):
 
 
 def save(img, path):
+    # trim the spare wall so the art fills more of the Buy box
+    img = img.crop((110, 90, SIZE - 110, SIZE - 130))
     img.save(path, "WEBP", quality=82, method=6)
 
 
