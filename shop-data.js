@@ -6,6 +6,10 @@ window.PRINT_SHOP = {
    "key": "poster",
    "label": "Fine Art Poster",
    "blurb": "Museum-quality matte paper, 189 g/m² and 10.3 mil thick. No glare, rich color, ready to frame however you like.",
+   "example": {
+    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/AB7DJ6SGYRUCTPAZSU4RWCLU.jpeg?width=640",
+    "alt": "Watching the Fence Line as an unframed fine art poster"
+   },
    "sizes": [
     {
      "size": "8x10",
@@ -21,6 +25,10 @@ window.PRINT_SHOP = {
    "key": "framed-poster",
    "label": "Framed Poster",
    "blurb": "The same matte print in a 0.75″ ayous wood frame behind an acrylite front protector. Hanging hardware included.",
+   "example": {
+    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/WKYIJ36V6GJCMEDVZWWHKZC5.jpeg?width=640",
+    "alt": "Blue Tree, Lavender Sky as a black framed poster"
+   },
    "sizes": [
     {
      "size": "8x10",
@@ -37,6 +45,10 @@ window.PRINT_SHOP = {
    "label": "Colored Frame Poster",
    "blurb": "The matte print in a solid pinewood frame with a matte finish, in 8 colors: ocean blue, red, forest green, lilac, orange, mint green, pink or yellow. Ready to hang.",
    "choose": "frame color and size",
+   "example": {
+    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/ZLNJGEYGRQSO4GIIC3MQ7YGC.jpeg?width=640",
+    "alt": "Barn on the Hill as a colored frame poster"
+   },
    "sizes": [
     {
      "size": "8x10",
@@ -52,6 +64,10 @@ window.PRINT_SHOP = {
    "key": "canvas",
    "label": "Gallery Canvas",
    "blurb": "1.25″ thick poly-cotton canvas, hand-stretched over solid wood bars with mounting brackets fitted. Arrives ready to hang.",
+   "example": {
+    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/WXXDFSA5SZEPGUKG6CQVFNLZ.jpeg?width=640",
+    "alt": "Pink Sky Reverie as a gallery canvas hanging on a wood wall"
+   },
    "sizes": [
     {
      "size": "8x10",
@@ -67,6 +83,10 @@ window.PRINT_SHOP = {
    "key": "framed-canvas",
    "label": "Framed Canvas",
    "blurb": "Canvas set in a 1.25″ pine frame with an open back, so the painting seems to float. Wall mount fitted.",
+   "example": {
+    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/2YUSDATYRFQNOCZPL4P76A7Q.jpeg?width=640",
+    "alt": "The Wanderer as a framed canvas"
+   },
    "sizes": [
     {
      "size": "8x10",
@@ -82,6 +102,10 @@ window.PRINT_SHOP = {
    "key": "metal",
    "label": "Metal Print",
    "blurb": "Aluminium on an MDF frame that hangs half an inch off the wall. Scratch and fade resistant, with colors that glow.",
+   "example": {
+    "src": "https://156676413.cdn6.editmysite.com/uploads/1/5/6/6/156676413/CXXC5D2GYWGGRNDFS5FTDWNR.jpeg?width=640",
+    "alt": "Cabin in Bloom as a metal print"
+   },
    "sizes": [
     {
      "size": "8x10",
