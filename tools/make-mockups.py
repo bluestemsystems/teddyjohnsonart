@@ -39,6 +39,8 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 OUT = REPO / "images" / "mockups"
 FONT = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 MARK = "teddyjohnsonart.com"
+# Wren asked (Dec 18) for no watermark on the homepage header photo.
+KEEP_CLEAN = {"hero.jpg"}
 
 SIZE = 1000          # square output, in px
 ART_W = 640          # long side of a 14 in print, in px
@@ -308,6 +310,10 @@ def main():
 
     clean = pathlib.Path(args.clean)
     for src in sorted(clean.glob("*.jpg")):
+        if src.name in KEEP_CLEAN:
+            (REPO / "images" / src.name).write_bytes(src.read_bytes())
+            print(f"  left clean: images/{src.name}")
+            continue
         img = Image.open(src).convert("RGB")
         out = corner_mark(img) if src.name in ("band.jpg",) else watermark(img)
         out.save(REPO / "images" / src.name, "JPEG", quality=86, optimize=True,
