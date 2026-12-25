@@ -431,7 +431,14 @@ window.PRINT_SHOP = {
    "title": "Under the Old Oak",
    "thumb": "images/painting-0831-sm.jpg?v=wm2",
    "full": "images/painting-0831.jpg?v=wm2",
-   "products": {},
+   "products": {
+    "canvas": "https://teddy-johnson-art.square.site/product/under-the-old-oak-canvas/XFWA6CLBKRQAK4M7X66CGMMU",
+    "colored-frame-poster": "https://teddy-johnson-art.square.site/product/under-the-old-oak-colored-frame-poster/J22MJTR3GBB2IYE7BCWS4X3G",
+    "framed-canvas": "https://teddy-johnson-art.square.site/product/under-the-old-oak-framed-canvas/BWUPC6WONYC4BZY2N2AYJ567",
+    "framed-poster": "https://teddy-johnson-art.square.site/product/under-the-old-oak-framed-poster/4CT7GFIAVKUS72OSY4K5U6XO",
+    "metal": "https://teddy-johnson-art.square.site/product/under-the-old-oak-metal/AQAAUFHGYPPRKFFFNLGVNNDI",
+    "poster": "https://teddy-johnson-art.square.site/product/under-the-old-oak-poster/UJRD5IGZOPBMN6JCLR2OIZ4S"
+   },
    "mockups": {
     "poster": "images/mockups/under-the-old-oak-poster.webp",
     "framed-poster": "images/mockups/under-the-old-oak-framed-poster.webp",
