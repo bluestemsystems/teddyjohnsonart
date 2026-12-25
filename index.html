@@ -167,7 +167,7 @@ var PAINTINGS = [
   {file:'painting-0492', title:'Down the Green River', featured:false, alt:'Green river with a small boat, trees on both banks and a blue sky'},
   {file:'painting-0487', title:'Cabin in Bloom', featured:false, alt:'Big flowering tree leaning over a meadow with a creek and a cabin behind a fence'},
   {file:'painting-0494', title:'Last Light', featured:false, alt:'Bright pink sky over a green field with dark blue trees and a low red sun'},
-  {file:'painting-0831', title:'Under the Old Oak', featured:false, alt:'White farmhouse with a gold wall and a red door in the shade of a big oak, with a fence line and a green yard'}
+  {file:'painting-0831', v:'wm2', title:'Under the Old Oak', featured:false, alt:'White farmhouse with a gold wall and a red door in the shade of a big oak, with a fence line and a green yard'}
 ];
 
 (function(){
@@ -177,7 +177,7 @@ var PAINTINGS = [
     var b=document.createElement('button');
     b.className='art'+(p.featured?'':' more');
     b.setAttribute('aria-label','View larger: '+(p.title||p.alt));
-    b.innerHTML='<div class="frame"><img src="images/'+p.file+'-sm.jpg?v=wm1" alt="'+p.alt.replace(/"/g,'&quot;')+'" loading="lazy" width="900" height="675"></div>';
+    b.innerHTML='<div class="frame"><img src="images/'+p.file+'-sm.jpg?v='+(p.v||'wm1')+'" alt="'+p.alt.replace(/"/g,'&quot;')+'" loading="lazy" width="900" height="675"></div>';
     b.addEventListener('click',function(){open(i)});
     grid.appendChild(b);
   });
@@ -195,7 +195,7 @@ var PAINTINGS = [
   var lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),cap=lb.querySelector('.cap'),cur=0,last=null;
   function open(i){
     cur=(i+ordered.length)%ordered.length;var p=ordered[cur];
-    lbImg.src='images/'+p.file+'.jpg?v=wm1';lbImg.alt=p.alt;
+    lbImg.src='images/'+p.file+'.jpg?v='+(p.v||'wm1');lbImg.alt=p.alt;
     cap.textContent=(p.title?p.title+'  ·  ':'')+(cur+1)+' / '+ordered.length;
     if(!lb.classList.contains('open')){last=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus();}
   }

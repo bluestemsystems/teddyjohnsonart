@@ -429,8 +429,8 @@ window.PRINT_SHOP = {
   },
   "under-the-old-oak": {
    "title": "Under the Old Oak",
-   "thumb": "images/painting-0831-sm.jpg?v=wm1",
-   "full": "images/painting-0831.jpg?v=wm1",
+   "thumb": "images/painting-0831-sm.jpg?v=wm2",
+   "full": "images/painting-0831.jpg?v=wm2",
    "products": {},
    "mockups": {
     "poster": "images/mockups/under-the-old-oak-poster.webp",
