@@ -286,6 +286,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prints", default="/mnt/project-files/teddy-print-files")
     ap.add_argument("--clean", default="/mnt/project-files/teddy-site/images-clean")
+    ap.add_argument("--only", action="append", default=[],
+                    help="limit to these print slugs / photo name prefixes (repeatable); "
+                         "use it when adding one painting so the others aren't rewritten")
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
 
@@ -295,6 +298,8 @@ def main():
     bw, bh = art_box()[2] - art_box()[0], art_box()[3] - art_box()[1]
     for p in prints:
         slug = p.stem
+        if args.only and slug not in args.only:
+            continue
         art = watermark(fit_art(Image.open(p).convert("RGB"), bw, bh))
         save(poster(art), OUT / f"{slug}-poster.webp")
         save(framed(art, (24, 23, 22), 8), OUT / f"{slug}-framed-poster.webp")
@@ -310,6 +315,8 @@ def main():
 
     clean = pathlib.Path(args.clean)
     for src in sorted(clean.glob("*.jpg")):
+        if args.only and not any(src.name.startswith(o) for o in args.only):
+            continue
         if src.name in KEEP_CLEAN:
             (REPO / "images" / src.name).write_bytes(src.read_bytes())
             print(f"  left clean: images/{src.name}")
