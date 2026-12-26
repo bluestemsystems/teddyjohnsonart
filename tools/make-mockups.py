@@ -23,8 +23,9 @@ The print files that Printful prints from are never touched, and must stay
 free of any watermark. Keep the clean photos out of this repo too, or the
 watermark protects nothing.
 
-Writes images/mockups/<slug>-<format>.webp (and, for colored frames,
-<slug>-colored-frame-poster-<color>.webp), then run build-shop-data.py.
+Writes images/mockups/<slug>-<format>.webp (and, for colored frames and
+framed canvas, <slug>-<format>-<color>.webp), then run build-shop-data.py.
+--format framed-canvas renders just that format and leaves the photos alone.
 The frames and colors are drawn to match Printful's product specs, so they
 are close but not a photograph: frame colors in particular vary by screen.
 """
@@ -56,6 +57,14 @@ FRAME_COLORS = [
     ("mint-green", (164, 214, 190)),
     ("pink", (236, 166, 186)),
     ("yellow", (238, 200, 70)),
+]
+
+# Framed canvas comes in black or white at Printful (Wren, Dec 26: offer both).
+# Keep keys in step with the framed-canvas "colors" in build-shop-data.py.
+# (key, frame rgb, rgb of the frame's inside seen in the float gap)
+CANVAS_FRAMES = [
+    ("black", (30, 29, 28), (18, 17, 16)),
+    ("white", (238, 236, 231), (214, 211, 205)),
 ]
 
 random.seed(7)
@@ -245,7 +254,7 @@ def canvas_wrap(art, depth_px=16):
     return c
 
 
-def framed_canvas(art):
+def framed_canvas(art, rgb=(30, 29, 28), inside=(18, 17, 16)):
     c = wall()
     box = art_box()
     gap, t = 13, int(0.42 * PX_PER_IN)
@@ -253,12 +262,12 @@ def framed_canvas(art):
     outer = (gbox[0] - t, gbox[1] - t, gbox[2] + t, gbox[3] + t)
     drop_shadow(c, outer, (5, 14), 20, 0.48)
     d = ImageDraw.Draw(c)
-    d.rectangle(gbox, fill=(18, 17, 16))
+    d.rectangle(gbox, fill=inside)
     weave = noise(art.size, 9, 0.4).convert("RGB")
     # the canvas floats: a little shadow in the gap below and right of it
     drop_shadow(c, box, (3, 5), 4, 0.6)
     c.paste(ImageChops.overlay(art, weave), box[:2])
-    frame(c, gbox, t, (30, 29, 28), 8)
+    frame(c, gbox, t, rgb, 8)
     return c
 
 
@@ -289,6 +298,9 @@ def main():
     ap.add_argument("--only", action="append", default=[],
                     help="limit to these print slugs / photo name prefixes (repeatable); "
                          "use it when adding one painting so the others aren't rewritten")
+    ap.add_argument("--format", action="append", default=[],
+                    help="only render these formats (e.g. framed-canvas); "
+                         "skips the site photos too")
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
 
@@ -301,18 +313,31 @@ def main():
         if args.only and slug not in args.only:
             continue
         art = watermark(fit_art(Image.open(p).convert("RGB"), bw, bh))
-        save(poster(art), OUT / f"{slug}-poster.webp")
-        save(framed(art, (24, 23, 22), 8), OUT / f"{slug}-framed-poster.webp")
-        for i, (key, rgb) in enumerate(FRAME_COLORS):
-            img = framed(art, rgb, 7, 0.75)
-            save(img, OUT / f"{slug}-colored-frame-poster-{key}.webp")
-            if i == 0:
-                save(img, OUT / f"{slug}-colored-frame-poster.webp")
-        save(canvas_wrap(art), OUT / f"{slug}-canvas.webp")
-        save(framed_canvas(art), OUT / f"{slug}-framed-canvas.webp")
-        save(metal(art), OUT / f"{slug}-metal.webp")
+        want = lambda k: not args.format or k in args.format
+        if want("poster"):
+            save(poster(art), OUT / f"{slug}-poster.webp")
+        if want("framed-poster"):
+            save(framed(art, (24, 23, 22), 8), OUT / f"{slug}-framed-poster.webp")
+        if want("colored-frame-poster"):
+            for i, (key, rgb) in enumerate(FRAME_COLORS):
+                img = framed(art, rgb, 7, 0.75)
+                save(img, OUT / f"{slug}-colored-frame-poster-{key}.webp")
+                if i == 0:
+                    save(img, OUT / f"{slug}-colored-frame-poster.webp")
+        if want("canvas"):
+            save(canvas_wrap(art), OUT / f"{slug}-canvas.webp")
+        if want("framed-canvas"):
+            for i, (key, rgb, inside) in enumerate(CANVAS_FRAMES):
+                img = framed_canvas(art, rgb, inside)
+                save(img, OUT / f"{slug}-framed-canvas-{key}.webp")
+                if i == 0:
+                    save(img, OUT / f"{slug}-framed-canvas.webp")
+        if want("metal"):
+            save(metal(art), OUT / f"{slug}-metal.webp")
         print(f"  mockups: {slug}")
 
+    if args.format:
+        return
     clean = pathlib.Path(args.clean)
     for src in sorted(clean.glob("*.jpg")):
         if args.only and not any(src.name.startswith(o) for o in args.only):

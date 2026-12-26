@@ -72,7 +72,13 @@ FORMATS = [
      "sizes": [{"size": "8x10", "price": 45}, {"size": "11x14", "price": 55}]},
     {"key": "framed-canvas", "label": "Framed Canvas",
      "blurb": "Canvas set in a 1.25″ pine frame with an open back, so the "
-              "painting seems to float. Wall mount fitted.",
+              "painting seems to float. Black or white frame. Wall mount fitted.",
+     # Each color is its own Square product ("... - White Framed Canvas"), so
+     # the Buy button follows the swatch. Keep keys in step with CANVAS_FRAMES
+     # in make-mockups.py.
+     "colors": [{"key": "black", "label": "Black", "hex": "#1e1d1c"},
+                {"key": "white", "label": "White", "hex": "#efede8"}],
+     "link_per_color": True,
      "sizes": [{"size": "8x10", "price": 75}, {"size": "11x14", "price": 105}]},
     {"key": "metal", "label": "Metal Print",
      "blurb": "Aluminium on an MDF frame that hangs half an inch off the wall. "
@@ -84,6 +90,12 @@ FORMATS = [
 SLUG_ALIASES = {
     # "blue-tree-lavender-sky-1": "blue-tree-lavender-sky",
 }
+
+# Framed canvas: each painting has a plain "- Framed Canvas" product plus one
+# named for the other color ("- White Framed Canvas"). The plain one is black,
+# except where listed here.
+PLAIN_FRAMED_CANVAS_COLOR = {"under-the-old-oak": "white"}
+CANVAS_COLOR_PREFIXES = ("white-", "black-")
 
 FORMAT_SUFFIXES = sorted((f["key"] for f in FORMATS), key=len, reverse=True)
 
@@ -125,7 +137,17 @@ def parse_sitemap(xml):
         slug = loc.split("/product/", 1)[1].split("/")[0]
         for suffix in FORMAT_SUFFIXES:
             if slug.endswith("-" + suffix):
-                out.append((loc, slug[: -(len(suffix) + 1)], suffix))
+                base = slug[: -(len(suffix) + 1)]
+                if suffix == "framed-canvas":
+                    for pre in CANVAS_COLOR_PREFIXES:
+                        if base.endswith("-" + pre[:-1]):
+                            base = base[: -len(pre)]
+                            suffix = "framed-canvas:" + pre[:-1]
+                            break
+                    else:
+                        suffix = ("framed-canvas:" +
+                                  PLAIN_FRAMED_CANVAS_COLOR.get(base, "black"))
+                out.append((loc, base, suffix))
                 break
         else:
             print(f"  ! unrecognised format in URL: {loc}", file=sys.stderr)
@@ -159,6 +181,15 @@ def main():
                 unmatched.add(square_slug)
                 continue
             cards[slug]["products"][fmt] = url
+        # the plain format key points at the first color, for older pages
+        for art in cards.values():
+            for f in FORMATS:
+                if f.get("link_per_color") and f["key"] not in art["products"]:
+                    for c in f["colors"]:
+                        u = art["products"].get(f"{f['key']}:{c['key']}")
+                        if u:
+                            art["products"][f["key"]] = u
+                            break
         if unmatched:
             print("\n! in Square but not on the shop page "
                   "(add to SLUG_ALIASES, or add the card):", file=sys.stderr)
@@ -182,6 +213,9 @@ def main():
     gaps = 0
     for slug, art in sorted(cards.items()):
         missing = [f["key"] for f in FORMATS if f["key"] not in art["products"]]
+        missing += [f"{f['key']}:{c['key']}" for f in FORMATS
+                    if f.get("link_per_color") for c in f["colors"]
+                    if f"{f['key']}:{c['key']}" not in art["products"]]
         nomock = [f["key"] for f in FORMATS if f["key"] not in art["mockups"]]
         gaps += len(missing)
         status = (f"all {len(FORMATS)}" if not missing
